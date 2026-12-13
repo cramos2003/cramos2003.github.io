@@ -473,12 +473,6 @@ h3 {
   letter-spacing: -0.09em;
 }
 
-h1 em {
-  color: var(--accent);
-  font-family: Georgia, "Times New Roman", serif;
-  font-weight: 400;
-}
-
 .hero-copy {
   max-width: 41rem;
   margin-top: 1.8rem;
